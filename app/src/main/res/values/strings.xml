@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ChatNow</string>
+    <string name="back_button_icon">Back Button Icon</string>
+    <string name="emoji">Emoji</string>
+    <string name="type_your_message">Type your message</string>
+    <string name="send">Send</string>
+</resources>
